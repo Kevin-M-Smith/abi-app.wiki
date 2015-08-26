@@ -1,4 +1,4 @@
-#[<< Previous Step](https://github.com/Kevin-M-Smith/abi-app/wiki/Update-Photos-(Steps-4,-5,-&-6))
+#[<<< Previous Step](https://github.com/Kevin-M-Smith/abi-app/wiki/Update-Photos-(Steps-4,-5,-&-6))
 
 ***
 
@@ -23,4 +23,4 @@
 
 ***
 #[Next Step >>>](https://github.com/Kevin-M-Smith/abi-app/wiki/Update-Photos-(Step-8))
-#[<< Previous Step](https://github.com/Kevin-M-Smith/abi-app/wiki/Update-Photos-(Steps-4,-5,-&-6))
+#[<<< Previous Step](https://github.com/Kevin-M-Smith/abi-app/wiki/Update-Photos-(Steps-4,-5,-&-6))
