@@ -53,3 +53,7 @@
 <img src="https://raw.githubusercontent.com/Kevin-M-Smith/abi-app/phase-one/www/img/doc/actualizar-fotos/21.png"/>
 
 <img src="https://raw.githubusercontent.com/Kevin-M-Smith/abi-app/phase-one/www/img/doc/actualizar-fotos/22.png"/>
+
+***
+#[Next Step >>>](https://github.com/Kevin-M-Smith/abi-app/wiki/Update-Photos-(Step-9))
+#[<< Previous Step](https://github.com/Kevin-M-Smith/abi-app/wiki/Update-Photos-(Step-7))
