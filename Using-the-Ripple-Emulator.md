@@ -6,23 +6,22 @@
 
 4. Click Blue Ripple Icon to the right of the URL 
 
-![](https://github.com/Kevin-M-Smith/abi-app/blob/phase-one/www/img/ripple/1.png)
+<img src = "https://github.com/Kevin-M-Smith/abi-app/blob/phase-one/www/img/doc/ripple/1.png" />
 
 5. Enable Ripple Mission Control
 
-![](https://github.com/Kevin-M-Smith/abi-app/blob/phase-one/www/img/ripple/2.png)
+<img src = "https://github.com/Kevin-M-Smith/abi-app/blob/phase-one/www/img/doc/ripple/2.png" />
 
 6. From the options, select the PhoneGap option. 
 
-![](https://github.com/Kevin-M-Smith/abi-app/blob/phase-one/www/img/ripple/3.png)
+<img src = "https://github.com/Kevin-M-Smith/abi-app/blob/phase-one/www/img/doc/ripple/3.png" />
 
-![](https://github.com/Kevin-M-Smith/abi-app/blob/phase-one/www/img/ripple/4.png)
+<img src = "https://github.com/Kevin-M-Smith/abi-app/blob/phase-one/www/img/doc/ripple/4.png" />
 
 7. Find the Devices Drop Down
 
-![](https://github.com/Kevin-M-Smith/abi-app/blob/phase-one/www/img/ripple/5.png)
+<img src = "https://github.com/Kevin-M-Smith/abi-app/blob/phase-one/www/img/doc/ripple/5.png" />
 
 8. Select Generic  QVGA (240x320) 
 
-![](https://github.com/Kevin-M-Smith/abi-app/blob/phase-one/www/img/ripple/6.png)
-
+<img src = "https://github.com/Kevin-M-Smith/abi-app/blob/phase-one/www/img/doc/ripple/6.png" />
