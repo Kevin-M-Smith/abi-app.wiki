@@ -1,3 +1,7 @@
+# [<<< Previous Step](https://github.com/Kevin-M-Smith/abi-app/wiki/Update-Photos-(Step-8))
+
+***
+
 ## 9. Rebuild the Manifest
 
 * Note this section requires a computer with [Python](https://www.python.org) installed. 
