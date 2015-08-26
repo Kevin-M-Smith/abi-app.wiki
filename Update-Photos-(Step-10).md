@@ -1,4 +1,4 @@
-# [<<< Previous Step](https://github.com/Kevin-M-Smith/abi-app/wiki/Update-Photos-(Step-8))
+# [<<< Previous Step](https://github.com/Kevin-M-Smith/abi-app/wiki/Update-Photos-(Step-9))
 
 ***
 
@@ -40,3 +40,6 @@
 * You will be emailed when the changes have been accepted; or if more information is required. 
 
 <img src="https://raw.githubusercontent.com/Kevin-M-Smith/abi-app/phase-one/www/img/doc/actualizar-fotos/31.png"/>
+
+***
+# [<<< Previous Step](https://github.com/Kevin-M-Smith/abi-app/wiki/Update-Photos-(Step-9))
