@@ -1,3 +1,7 @@
+# [<<< Previous Step](https://github.com/Kevin-M-Smith/abi-app/wiki/Update-Photos-(Step-8))
+
+***
+
 ## 10. Submit the Changes
 * Now go back to GitHub Desktop. 
 * Select the ``Uncommitted Changes`` tab. 
