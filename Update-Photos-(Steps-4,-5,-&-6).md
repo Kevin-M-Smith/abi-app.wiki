@@ -1,4 +1,4 @@
-#[<< Previous Step](https://github.com/Kevin-M-Smith/abi-app/wiki/Update-Photos--(Steps-1,-2,-&-3)) 
+#[<<< Previous Step](https://github.com/Kevin-M-Smith/abi-app/wiki/Update-Photos--(Steps-1,-2,-&-3)) 
 
 ***
 
@@ -22,5 +22,5 @@
 __Remember the directory where you cloned the repository, you will need it for the next step.__
 
 ***
-#[Next Step >>](https://github.com/Kevin-M-Smith/abi-app/wiki/Update-Photos-(Step-7))
-#[<< Previous Step](https://github.com/Kevin-M-Smith/abi-app/wiki/Update-Photos--(Steps-1,-2,-&-3)) 
+#[Next Step >>>](https://github.com/Kevin-M-Smith/abi-app/wiki/Update-Photos-(Step-7))
+#[<<< Previous Step](https://github.com/Kevin-M-Smith/abi-app/wiki/Update-Photos--(Steps-1,-2,-&-3)) 
