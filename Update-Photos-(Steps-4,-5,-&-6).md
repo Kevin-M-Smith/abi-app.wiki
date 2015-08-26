@@ -1,3 +1,7 @@
+#[<<Previous Step](https://github.com/Kevin-M-Smith/abi-app/wiki/Update-Photos--(Steps-1,-2,-&-3)) 
+
+***
+
 ## 4. Download GitHub Desktop
  * Navigate to: [https://desktop.github.com](https://desktop.github.com)
  * Download the appropriate version for your operating system. 
