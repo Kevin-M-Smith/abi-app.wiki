@@ -16,3 +16,7 @@
 
   * The new icon should appear in the directory:
 <img src="https://raw.githubusercontent.com/Kevin-M-Smith/abi-app/phase-one/www/img/doc/actualizar-fotos/13.png"/>
+
+***
+#[Next Step >>>](https://github.com/Kevin-M-Smith/abi-app/wiki/Update-Photos-(Step-8))
+#[<< Previous Step](https://github.com/Kevin-M-Smith/abi-app/wiki/Update-Photos-(Steps-4,-5,-&-6))
