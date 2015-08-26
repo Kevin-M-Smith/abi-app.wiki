@@ -1,1 +1,0 @@
-[Actualizar Fotos (1, 2, 3)](https://github.com/Kevin-M-Smith/abi-app/wiki/Actualizar-Fotos--(Etapas-1,-2,-&-3))
