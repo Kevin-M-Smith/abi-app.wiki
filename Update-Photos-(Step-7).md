@@ -1,3 +1,7 @@
+#[<< Previous Step](https://github.com/Kevin-M-Smith/abi-app/wiki/Update-Photos-(Steps-4,-5,-&-6))
+
+***
+
 ## 7. Add the Icon for the Order
 * Open the cloned directory, and navigate to ``abi-app/www/img/icones``. 
 
