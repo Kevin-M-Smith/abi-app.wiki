@@ -1,3 +1,7 @@
+#[<< Previous Step](https://github.com/Kevin-M-Smith/abi-app/wiki/Update-Photos-(Step-7))
+
+***
+
 ## 8. Add the Fotos
 
 * Return to ``abi-app/www/img/``. 
